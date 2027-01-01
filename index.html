@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دعوت‌نامه جشن عروسی مصطفی کریمی و دوشیزه اصلانی</title>
+
+  <!-- فونت‌های فارسی گوگل به‌عنوان فالبک و گزینه‌های متنوع در منوی ویرایش -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lalezar&family=Markazi+Text:wght@500;700&family=Rubik:wght@400;500;700&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: 'var(--accent-color)',
+            accentSoft: 'var(--accent-secondary)',
+            ink: 'var(--text-color)',
+            charcoal: 'var(--muted-text)',
+            displayCharcoal: 'var(--heading-color)',
+          },
+          fontFamily: {
+            display: ['var(--font-heading)'],
+            sans: ['var(--font-body)'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* متغیرهای اصلی رنگ، شفافیت و فونت (قابل ویرایش زنده در منوی کنار صفحه) */
+    :root {
+      --card-tint-rgb: 238, 198, 184;
+      --card-opacity: 0.65;
+      --card-blur: 0px;
+      --accent-color: #731E18;
+      --accent-secondary: #5C140E;
+      --gold-color: #B58448;
+      --heading-color: #2F3133;
+      --text-color: #1E1B18;
+      --muted-text: #3A3532;
+      --font-heading: 'Pinar', 'Vazirmatn', sans-serif;
+      --font-body: 'Dana', 'Vazirmatn', sans-serif;
+      --couple-size: 2.2rem;
+      --body-size: 0.95rem;
+    }
+
+    /* تعریف فونت محلی پینار (Pinar) برای تیترها، نام مدعو، نام عروس و داماد و اعداد شمارش معکوس */
+    @font-face {
+      font-family: 'Pinar';
+      src: url('./fonts/Pinar-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Pinar';
+      src: url('./fonts/Pinar-Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* تعریف فونت محلی دانا (Dana) برای متن‌ها، دکمه‌ها و فرم‌ها */
+    @font-face {
+      font-family: 'Dana';
+      src: url('./fonts/Dana-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Dana';
+      src: url('./fonts/Dana-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Dana';
+      src: url('./fonts/Dana-Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* پس‌زمینه نقاشی کاملاً واضح و بدون هیچ لایه فید */
+    body {
+      background-color: #3B1813;
+      background-image: url('van Gogh – Vase with chinese asters and gladioli, 1886.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: var(--muted-text);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      font-feature-settings: "ss01";
+      overflow-x: hidden;
+    }
+
+    .font-pinar {
+      font-family: var(--font-heading);
+      font-feature-settings: "ss01";
+    }
+
+    .font-dana {
+      font-family: var(--font-body);
+      font-feature-settings: "ss01";
+    }
+
+    .couple-title {
+      font-size: var(--couple-size);
+      line-height: 1.38;
+    }
+
+    /* کارت اصلی طاق‌دار رمانتیک (Arch-Top) نیمه‌شفاف روی نقاشی با قاب دوخطی طلایی عتیق */
+    .arch-card {
+      position: relative;
+      background: rgba(var(--card-tint-rgb), var(--card-opacity));
+      backdrop-filter: blur(var(--card-blur));
+      -webkit-backdrop-filter: blur(var(--card-blur));
+      border-radius: 210px 210px 28px 28px;
+      border: 1px solid rgba(181, 132, 72, 0.55);
+      transition: background-color 0.2s ease;
+    }
+    .arch-card::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 202px 202px 22px 22px;
+      border: 1px solid rgba(181, 132, 72, 0.45);
+      pointer-events: none;
+    }
+
+    /* کارت‌های بخش‌های میانی با فرم طاق ملایم و قاب داخلی ظریف (غیرمستطیلی) */
+    .ornamental-card {
+      position: relative;
+      background: rgba(var(--card-tint-rgb), var(--card-opacity));
+      backdrop-filter: blur(var(--card-blur));
+      -webkit-backdrop-filter: blur(var(--card-blur));
+      border-radius: 48px 48px 24px 24px;
+      border: 1px solid rgba(181, 132, 72, 0.5);
+      transition: background-color 0.2s ease;
+    }
+    .ornamental-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 41px 41px 18px 18px;
+      border: 1px solid rgba(181, 132, 72, 0.35);
+      pointer-events: none;
+    }
+
+    /* قاب کنگره‌دار/تزئینی برای نام مدعو روی پاکت بسته */
+    .scalloped-plaque {
+      position: relative;
+      background: rgba(255, 250, 246, 0.72);
+      border: 1.5px solid rgba(181, 132, 72, 0.65);
+      border-radius: 26px 26px 26px 26px;
+      box-shadow: inset 0 0 0 3px rgba(255, 250, 246, 0.5), inset 0 0 0 4px rgba(181, 132, 72, 0.35);
+    }
+
+    /* کادرهای طاق‌دار کوچک برای اعداد شمارش معکوس */
+    .countdown-arch {
+      background: rgba(255, 250, 246, 0.6);
+      border-radius: 36px 36px 14px 14px;
+      border: 1px solid rgba(181, 132, 72, 0.45);
+    }
+
+    /* کادرهای داخلی هماهنگ و نیمه‌شفاف */
+    .inner-glass {
+      background: rgba(255, 250, 246, 0.58);
+      border-radius: 24px;
+      border: 1px solid rgba(181, 132, 72, 0.42);
+    }
+
+    /* نوار تزئینی تاریخ و ساعت */
+    .date-ribbon {
+      position: relative;
+      background: rgba(255, 250, 246, 0.62);
+      border-radius: 32px;
+      border: 1px solid rgba(181, 132, 72, 0.55);
+      box-shadow: inset 0 0 0 3px rgba(255, 250, 246, 0.45), inset 0 0 0 4px rgba(181, 132, 72, 0.3);
+    }
+
+    /* ورودی‌های فرم با پس‌زمینه کرم لطیف نیمه‌شفاف */
+    .inner-input {
+      background: rgba(255, 250, 246, 0.68);
+      border: 1px solid rgba(181, 132, 72, 0.45);
+      color: var(--text-color);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .inner-input:focus {
+      outline: none;
+      background: rgba(255, 250, 246, 0.88);
+      border-color: var(--accent-color);
+    }
+
+    /* دکمه اصلی زرشکی/عنابی هماهنگ با نقاشی ون‌گوگ */
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* انیمیشن موج موزیک */
+    .music-bar {
+      animation: equalizer 1.1s infinite ease-in-out;
+    }
+    .music-bar:nth-child(2) { animation-delay: 0.2s; }
+    .music-bar:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes equalizer {
+      0%, 100% { height: 6px; }
+      50% { height: 16px; }
+    }
+    .music-paused .music-bar {
+      animation: none;
+      height: 5px;
+    }
+
+    /* استایل پنل ویرایش زنده دو‌تب */
+    #editor-panel {
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    #editor-panel.closed {
+      transform: translateX(-105%);
+    }
+    .color-input-box {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border: 1.5px solid #d1d5db;
+      border-radius: 10px;
+      cursor: pointer;
+      padding: 0;
+      background: transparent;
+    }
+    .color-input-box::-webkit-color-swatch-wrapper { padding: 2px; }
+    .color-input-box::-webkit-color-swatch { border: none; border-radius: 7px; }
+
+    /* نشانگر حالت ویرایش مستقیم روی کارت */
+    body.inline-edit-active [data-editable] {
+      outline: 1.5px dashed #731E18;
+      outline-offset: 4px;
+      border-radius: 8px;
+      cursor: text;
+      transition: background-color 0.2s ease;
+    }
+    body.inline-edit-active [data-editable]:hover,
+    body.inline-edit-active [data-editable]:focus {
+      background-color: rgba(255, 250, 246, 0.65);
+      outline-color: #2F3133;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased text-charcoal selection:bg-accent/25 selection:text-ink">
+
+  <!-- =========================================================
+       ۱. صفحه اول: پاکت دعوت‌نامه همراه با نام اختصاصی مدعو
+       ========================================================= -->
+  <div id="envelope-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5">
+    <div class="relative z-10 flex flex-col items-center text-center max-w-sm w-full arch-card px-6 pt-12 pb-8">
+      <!-- تزئین بالای طاق پاکت -->
+      <svg class="w-16 h-6 text-[#B58448] mb-2" viewBox="0 0 80 28" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M10 20 Q40 2 70 20" />
+        <circle cx="40" cy="8" r="2.5" fill="#731E18" stroke="none" />
+        <circle cx="24" cy="14" r="1.5" fill="currentColor" stroke="none" />
+        <circle cx="56" cy="14" r="1.5" fill="currentColor" stroke="none" />
+      </svg>
+
+      <h1 id="envelope-title" data-editable="envelopeTitle" class="font-pinar text-2xl sm:text-3xl font-bold text-displayCharcoal mb-4">
+        دعوت‌نامه جشن عروسی
+      </h1>
+
+      <!-- کادر تزئینی کنگره‌دار برای نمایش نام مدعو پیش از باز کردن پاکت -->
+      <div class="w-full max-w-[295px] mb-6 px-5 py-3.5 scalloped-plaque">
+        <p id="envelope-subtitle" data-editable="envelopeSubtitle" class="font-dana text-xs font-medium text-charcoal">
+          تقدیم به حضور گرامی
+        </p>
+        <p id="envelope-guest-name" data-editable="defaultGuestName" class="font-pinar text-lg sm:text-xl font-bold text-displayCharcoal mt-1 leading-relaxed">
+          خانواده محترم رضایی
+        </p>
+      </div>
+
+      <!-- پاکت نامه بسته با تم کرم و طلایی/زرشکی -->
+      <div id="envelope-box" class="relative w-full max-w-[295px] h-44 sm:h-48 cursor-pointer group" onclick="openInvitation()">
+        <!-- بدنه پاکت -->
+        <div class="absolute inset-0 rounded-[24px] bg-[#FAF3EB] border border-[#B58448]/60 shadow-[0_14px_34px_rgba(45,11,8,0.18)] overflow-hidden">
+          <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 300 192" preserveAspectRatio="none">
+            <polygon points="0,0 150,104 0,192" fill="#F0DFD3" opacity="0.85"/>
+            <polygon points="300,0 150,104 300,192" fill="#F0DFD3" opacity="0.85"/>
+            <polygon points="0,192 150,96 300,192" fill="#FAF3EB" stroke="#B58448" stroke-opacity="0.45" stroke-width="1.2"/>
+          </svg>
+        </div>
+
+        <!-- درب بالایی پاکت -->
+        <div class="envelope-flap absolute top-0 inset-x-0 h-26 sm:h-28 pointer-events-none">
+          <svg class="w-full h-full" viewBox="0 0 300 116" preserveAspectRatio="none">
+            <path d="M4,4 L296,4 L156,106 Q150,112 144,106 Z" fill="#FFF9F4" stroke="#B58448" stroke-opacity="0.55" stroke-width="1.4"/>
+          </svg>
+        </div>
+
+        <!-- مهر مومی زرشکی در مرکز پاکت -->
+        <button
+          type="button"
+          aria-label="گشودن پاکت دعوت‌نامه"
+          class="wax-seal absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[70px] h-[70px] rounded-full border-2 border-[#FFF9F4]/80 flex items-center justify-center text-[#FFF9F4] transition-transform group-hover:scale-105"
+        >
+          <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        onclick="openInvitation()"
+        class="accent-btn font-dana mt-7 px-8 py-3 rounded-full text-sm font-bold tracking-wide"
+      >
+        گشودن دعوت‌نامه
+      </button>
+      <p class="font-dana text-xs text-ink/80 mt-2.5 font-medium">همراه با موسیقی ملایم</p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       ۲. دکمه شناور کنترل موزیک و دکمه باز کردن منوی ویرایش
+       ========================================================= -->
+  <button
+    id="music-toggle-btn"
+    type="button"
+    onclick="toggleMusic()"
+    title="پخش / توقف موسیقی"
+    class="fixed bottom-5 left-5 z-40 w-12 h-12 rounded-full bg-[#FFF9F4]/90 border-2 border-accent shadow-lg flex items-center justify-center gap-1 text-accent hover:scale-105 transition-transform music-paused"
+  >
+    <span class="music-bar w-1 rounded-full bg-accent"></span>
+    <span class="music-bar w-1 rounded-full bg-accentSoft"></span>
+    <span class="music-bar w-1 rounded-full bg-accent"></span>
+  </button>
+
+  <!-- دکمه شناور باز کردن منوی ویرایش کارت -->
+  <button
+    id="editor-toggle-btn"
+    type="button"
+    onclick="toggleEditorPanel()"
+    class="fixed top-5 left-5 z-[60] flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#1E1B18] text-white text-xs sm:text-sm font-bold shadow-xl hover:scale-105 transition-transform font-dana"
+  >
+    <span>🎨</span>
+    <span>ویرایش کارت</span>
+  </button>
+
+  <!-- پنل کشویی دو‌تب ویرایش زنده (متن‌ها + رنگ و فونت) -->
+  <aside
+    id="editor-panel"
+    class="closed fixed top-0 left-0 bottom-0 z-[70] w-[320px] sm:w-[360px] bg-white text-[#1E1B18] shadow-2xl border-r border-gray-200 flex flex-col font-dana"
+    dir="rtl"
+  >
+    <!-- هدر پنل -->
+    <div class="flex items-center justify-between px-5 py-4 border-b border-gray-200 bg-gray-50">
+      <div>
+        <h2 class="text-sm font-bold text-[#1E1B18]">🎨 ویرایش زنده کارت دعوت</h2>
+        <p class="text-[11px] text-gray-500 mt-0.5">تغییرات بلافاصله روی کارت اعمال می‌شوند</p>
+      </div>
+      <button
+        type="button"
+        onclick="toggleEditorPanel()"
+        aria-label="بستن منو"
+        class="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-gray-100 text-sm font-bold"
+      >
+        ✕
+      </button>
+    </div>
+
+    <!-- تب‌های پنل -->
+    <div class="grid grid-cols-2 border-b border-gray-200 bg-gray-50/70 p-1.5 gap-1.5">
+      <button
+        id="tab-btn-texts"
+        type="button"
+        onclick="switchEditorTab('texts')"
+        class="py-2 rounded-xl text-xs font-bold transition-colors bg-[#1E1B18] text-white shadow-sm"
+      >
+        📝 متن‌ها
+      </button>
+      <button
+        id="tab-btn-style"
+        type="button"
+        onclick="switchEditorTab('style')"
+        class="py-2 rounded-xl text-xs font-bold transition-colors bg-white text-gray-700 hover:bg-gray-100 border border-gray-200"
+      >
+        🎨 رنگ و فونت
+      </button>
+    </div>
+
+    <!-- بدنه اسکرول‌شونده پنل -->
+    <div class="flex-1 overflow-y-auto p-5">
+
+      <!-- =====================================
+           تب ۱: ویرایش متن‌ها
+           ===================================== -->
+      <div id="tab-content-texts" class="space-y-4">
+        <!-- سوییچ ویرایش مستقیم روی کارت -->
+        <div class="flex items-center justify-between p-3 rounded-2xl bg-[#FAF4F0] border border-[#731E18]/25">
+          <div>
+            <p class="text-xs font-bold text-[#1E1B18]">ویرایش مستقیم روی کارت</p>
+            <p class="text-[11px] text-gray-600 mt-0.5">روی هر متنی کلیک کنید و تایپ نمایید</p>
+          </div>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input id="inline-edit-toggle" type="checkbox" class="sr-only peer" onchange="toggleInlineEdit(this.checked)" />
+            <div class="w-10 h-5 bg-gray-300 rounded-full peer peer-checked:bg-[#731E18] after:content-[''] after:absolute after:top-0.5 after:right-0.5 after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:-translate-x-5"></div>
+          </label>
+        </div>
+
+        <!-- فیلدهای ساختاریافته -->
+        <div class="space-y-3">
+          <div>
+            <label for="ed-envelopeTitle" class="block text-[11px] font-bold text-gray-700 mb-1">عنوان پاکت (صفحه اول)</label>
+            <input id="ed-envelopeTitle" type="text" oninput="updateTextField('envelopeTitle', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+          </div>
+
+          <div>
+            <label for="ed-defaultGuestName" class="block text-[11px] font-bold text-gray-700 mb-1">نام پیش‌فرض میهمان</label>
+            <input id="ed-defaultGuestName" type="text" oninput="updateTextField('defaultGuestName', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label for="ed-groomName" class="block text-[11px] font-bold text-gray-700 mb-1">نام داماد</label>
+              <input id="ed-groomName" type="text" oninput="updateTextField('groomName', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+            </div>
+            <div>
+              <label for="ed-brideName" class="block text-[11px] font-bold text-gray-700 mb-1">نام عروس</label>
+              <input id="ed-brideName" type="text" oninput="updateTextField('brideName', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+            </div>
+          </div>
+
+          <div>
+            <label for="ed-greetingPrefix" class="block text-[11px] font-bold text-gray-700 mb-1">جمله آغازین خوش‌آمدگویی</label>
+            <input id="ed-greetingPrefix" type="text" oninput="updateTextField('greetingPrefix', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+          </div>
+
+          <div>
+            <label for="ed-invitationText" class="block text-[11px] font-bold text-gray-700 mb-1">متن دعوت‌نامه</label>
+            <textarea id="ed-invitationText" rows="3" oninput="updateTextField('invitationText', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18] resize-none leading-5"></textarea>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label for="ed-persianDateText" class="block text-[11px] font-bold text-gray-700 mb-1">تاریخ مراسم</label>
+              <input id="ed-persianDateText" type="text" oninput="updateTextField('persianDateText', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+            </div>
+            <div>
+              <label for="ed-persianTimeText" class="block text-[11px] font-bold text-gray-700 mb-1">ساعت مراسم</label>
+              <input id="ed-persianTimeText" type="text" oninput="updateTextField('persianTimeText', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+            </div>
+          </div>
+
+          <div>
+            <label for="ed-venueName" class="block text-[11px] font-bold text-gray-700 mb-1">نام تالار</label>
+            <input id="ed-venueName" type="text" oninput="updateTextField('venueName', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+          </div>
+
+          <div>
+            <label for="ed-venueAddress" class="block text-[11px] font-bold text-gray-700 mb-1">آدرس تالار</label>
+            <input id="ed-venueAddress" type="text" oninput="updateTextField('venueAddress', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none focus:border-[#731E18]" />
+          </div>
+
+          <div>
+            <label for="ed-venuePhoneDisplay" class="block text-[11px] font-bold text-gray-700 mb-1">تلفن تالار</label>
+            <input id="ed-venuePhoneDisplay" type="text" dir="ltr" oninput="updateTextField('venuePhoneDisplay', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 text-right focus:outline-none focus:border-[#731E18]" />
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           تب ۲: ویرایش رنگ، شفافیت، عکس پس‌زمینه و فونت
+           ===================================== -->
+      <div id="tab-content-style" class="hidden space-y-6">
+        <!-- ۱. بارگذاری عکس پس‌زمینه محلی برای پیش‌نمایش زنده -->
+        <div class="p-3.5 rounded-2xl bg-[#FAF4F0] border border-[#731E18]/20 space-y-2">
+          <label for="bg-image-upload" class="block text-xs font-bold text-[#1E1B18]">🖼️ پیش‌نمایش عکس پس‌زمینه</label>
+          <p class="text-[11px] text-gray-600 leading-5">
+            تابلوی ون‌گوگ را برای پیش‌نمایش زنده انتخاب کنید. (در نسخه نهایی، فایل عکس را با نام <span class="font-mono font-bold">bg-art.jpg</span> کنار <span class="font-mono font-bold">index.html</span> بگذارید.)
+          </p>
+          <input
+            id="bg-image-upload"
+            type="file"
+            accept="image/*"
+            onchange="handleBgImageUpload(event)"
+            class="block w-full text-[11px] text-gray-700 file:ml-2 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-[#731E18] file:text-white hover:file:bg-[#A63A2B] cursor-pointer"
+          />
+        </div>
+
+        <!-- ۲. تنظیم شفافیت، مات‌شدن و گردی گوشه‌های کارت -->
+        <div class="space-y-3.5">
+          <h3 class="text-xs font-bold text-gray-700">تنظیمات کارت نیمه‌شفاف</h3>
+
+          <div>
+            <div class="flex justify-between text-[11px] text-gray-600 mb-1">
+              <label for="range-card-opacity">شفافیت کارت (Card Opacity)</label>
+              <span id="val-card-opacity" dir="ltr">0.65</span>
+            </div>
+            <input id="range-card-opacity" type="range" min="0.2" max="0.95" step="0.01" value="0.65" class="w-full accent-[#731E18]" oninput="updateOpacityVar(this.value)" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-[11px] text-gray-600 mb-1">
+              <label for="range-card-blur">میزان مات شدن پشت کارت (Blur)</label>
+              <span id="val-card-blur" dir="ltr">0px</span>
+            </div>
+            <input id="range-card-blur" type="range" min="0" max="16" step="1" value="0" class="w-full accent-[#731E18]" oninput="updatePxVar('--card-blur', this.value, 'val-card-blur')" />
+          </div>
+        </div>
+
+        <!-- ۳. انتخاب رنگ‌ها -->
+        <div>
+          <h3 class="text-xs font-bold text-gray-700 mb-3">تنظیم دقیق رنگ‌ها</h3>
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <label for="pick-card-tint" class="text-xs text-gray-700">رنگ فید کارت</label>
+              <div class="flex items-center gap-2">
+                <span id="hex-card-tint" class="text-[11px] font-mono text-gray-500 uppercase" dir="ltr">#EEC6B8</span>
+                <input id="pick-card-tint" type="color" value="#EEC6B8" class="color-input-box" oninput="updateCardTintColor(this.value)" />
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <label for="pick-accent" class="text-xs text-gray-700">رنگ دکمه‌ها و مهر</label>
+              <div class="flex items-center gap-2">
+                <span id="hex-accent" class="text-[11px] font-mono text-gray-500 uppercase" dir="ltr">#731E18</span>
+                <input id="pick-accent" type="color" value="#731E18" class="color-input-box" oninput="updateCssVar('--accent-color', this.value, 'hex-accent')" />
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <label for="pick-heading" class="text-xs text-gray-700">رنگ تیترها و اعداد</label>
+              <div class="flex items-center gap-2">
+                <span id="hex-heading" class="text-[11px] font-mono text-gray-500 uppercase" dir="ltr">#2F3133</span>
+                <input id="pick-heading" type="color" value="#2F3133" class="color-input-box" oninput="updateCssVar('--heading-color', this.value, 'hex-heading')" />
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <label for="pick-text" class="text-xs text-gray-700">رنگ متن اصلی</label>
+              <div class="flex items-center gap-2">
+                <span id="hex-text" class="text-[11px] font-mono text-gray-500 uppercase" dir="ltr">#1E1B18</span>
+                <input id="pick-text" type="color" value="#1E1B18" class="color-input-box" oninput="updateCssVar('--text-color', this.value, 'hex-text')" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ۴. فونت‌ها و اندازه نام عروس و داماد -->
+        <div class="space-y-3.5">
+          <h3 class="text-xs font-bold text-gray-700">فونت‌ها و اندازه متن</h3>
+
+          <div>
+            <label for="select-heading-font" class="block text-[11px] text-gray-600 mb-1">فونت تیترها و اسامی</label>
+            <select id="select-heading-font" onchange="updateCssVar('--font-heading', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none">
+              <option value="'Pinar', 'Vazirmatn', sans-serif">پینار (محلی / پیش‌فرض)</option>
+              <option value="'Vazirmatn', sans-serif">وزیرمتن (Vazirmatn)</option>
+              <option value="'Lalezar', 'Vazirmatn', sans-serif">لاله‌زار (Lalezar)</option>
+              <option value="'Amiri', serif">امیری (کلاسیک)</option>
+              <option value="'Markazi Text', serif">مرکزی (Markazi Text)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="select-body-font" class="block text-[11px] text-gray-600 mb-1">فونت متن‌ها و فرم</label>
+            <select id="select-body-font" onchange="updateCssVar('--font-body', this.value)" class="w-full rounded-xl border border-gray-300 bg-gray-50 px-3 py-2 text-xs text-gray-800 focus:outline-none">
+              <option value="'Dana', 'Vazirmatn', sans-serif">دانا (محلی / پیش‌فرض)</option>
+              <option value="'Vazirmatn', sans-serif">وزیرمتن (Vazirmatn)</option>
+              <option value="'Rubik', 'Vazirmatn', sans-serif">روبیک (Rubik)</option>
+              <option value="'Amiri', serif">امیری (Amiri)</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-[11px] text-gray-600 mb-1">
+              <label for="range-couple-size">اندازه نام عروس و داماد</label>
+              <span id="val-couple-size" dir="ltr">2.2rem</span>
+            </div>
+            <input id="range-couple-size" type="range" min="1.5" max="3.2" step="0.05" value="2.2" class="w-full accent-[#731E18]" oninput="updateSizeVar('--couple-size', this.value, 'val-couple-size')" />
+          </div>
+
+          <button
+            type="button"
+            onclick="resetThemeDefaults()"
+            class="w-full py-2 px-3 rounded-xl border border-gray-300 hover:bg-gray-50 text-gray-600 text-xs font-medium transition-colors"
+          >
+            بازگشت رنگ و تنظیمات به پیش‌فرض
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- فوتر ثابت پنل: دکمه دانلود فایل نهایی -->
+    <div class="p-4 border-t border-gray-200 bg-gray-50">
+      <button
+        type="button"
+        onclick="downloadFinalHtml()"
+        class="w-full py-3 px-4 rounded-xl bg-[#1E1B18] hover:bg-black text-white text-xs font-bold shadow-md transition-colors"
+      >
+        ⬇️ دانلود فایل نهایی (بدون منو)
+      </button>
+    </div>
+  </aside>
+
+  <!-- پیام کوتاه (Toast) -->
+  <div id="editor-toast" class="fixed bottom-6 right-5 z-[80] hidden px-4 py-2.5 rounded-xl bg-[#1E1B18] text-white text-xs font-bold shadow-lg font-dana"></div>
+
+  <!-- عنصر صوتی اختیاری برای فایل محلی music.mp3 -->
+  <audio id="bg-audio-el" loop preload="none"></audio>
+
+  <!-- =========================================================
+       ۳. بدنه اصلی کارت دعوت روی نقاشی
+       ========================================================= -->
+  <main id="main-content" class="relative z-10 max-w-lg mx-auto px-4 py-8 sm:py-12 space-y-6">
+
+    <!-- بخش ۱: کارت اصلی دعوت‌نامه با قاب طاق‌دار رمانتیک -->
+    <section class="fade-in-up arch-card px-6 sm:px-9 pt-14 pb-10 text-center">
+      <!-- تزئین گیاهی طاق بالا در رنگ طلایی عتیق و زرشکی -->
+      <div class="flex justify-center mb-4">
+        <svg class="w-28 h-12" viewBox="0 0 120 56" fill="none" stroke-linecap="round">
+          <path d="M60 48V16" stroke="#B58448" stroke-width="1.5"/>
+          <path d="M60 36C48 34 40 27 34 20" stroke="#B58448" stroke-width="1.4"/>
+          <path d="M60 36C72 34 80 27 86 20" stroke="#B58448" stroke-width="1.4"/>
+          <path d="M60 25C52 21 48 14 46 8" stroke="#B58448" stroke-width="1.3"/>
+          <path d="M60 25C68 21 72 14 74 8" stroke="#B58448" stroke-width="1.3"/>
+          <circle cx="60" cy="11" r="3" fill="#731E18"/>
+          <circle cx="34" cy="20" r="2.2" fill="#731E18"/>
+          <circle cx="86" cy="20" r="2.2" fill="#731E18"/>
+          <circle cx="46" cy="8" r="1.8" fill="#B58448"/>
+          <circle cx="74" cy="8" r="1.8" fill="#B58448"/>
+        </svg>
+      </div>
+
+      <!-- خوش‌آمدگویی اختصاصی به مدعو -->
+      <div class="inline-flex items-center gap-1.5 px-5 py-1.5 rounded-full inner-glass text-ink text-xs sm:text-sm font-bold mb-5">
+        <span id="guest-banner-text" data-editable="guestBanner" class="font-dana">میهمان گرامی، خانواده محترم رضایی</span>
+      </div>
+
+      <p id="invitation-text" data-editable="invitationText" class="font-dana text-xs sm:text-sm text-ink leading-7 max-w-xs mx-auto mb-6 font-medium">
+        با دل‌هایی سرشار از مهر و شادمانی، شما را به جشن آغاز زندگی مشترکمان دعوت می‌نماییم.
+      </p>
+
+      <!-- نام عروس و داماد با فونت پینار و رنگ ذغالی -->
+      <div class="my-5">
+        <h1 class="font-pinar couple-title font-bold text-displayCharcoal">
+          <span id="groom-name" data-editable="groomName" class="block">مصطفی کریمی</span>
+          <span class="inline-flex items-center justify-center my-2 text-accent">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </span>
+          <span id="bride-name" data-editable="brideName" class="block">دوشیزه اصلانی</span>
+        </h1>
+      </div>
+
+      <!-- جداکننده ظریف طلایی و زرشکی -->
+      <div class="flex items-center justify-center gap-3 my-6">
+        <span class="h-px w-14 bg-[#B58448]/70"></span>
+        <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/>
+        </svg>
+        <span class="h-px w-14 bg-[#B58448]/70"></span>
+      </div>
+
+      <!-- نوار تزئینی تاریخ و ساعت مراسم -->
+      <div class="date-ribbon py-4 px-5">
+        <p id="wedding-date-text" data-editable="persianDateText" class="font-pinar text-lg sm:text-xl font-bold text-displayCharcoal">
+          شنبه، ۳ بهمن ۱۴۰۵
+        </p>
+        <p id="wedding-time-text" data-editable="persianTimeText" class="font-dana text-sm font-medium text-charcoal mt-1">
+          ساعت ۱۹:۰۰
+        </p>
+
+        <button
+          type="button"
+          onclick="downloadCalendarFile()"
+          class="accent-btn mt-4 inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-bold font-dana"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+          </svg>
+          <span>ذخیره در تقویم</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- بخش ۲: شمارش معکوس زنده با کادرهای طاق‌دار -->
+    <section class="fade-in-up ornamental-card px-6 py-7 text-center">
+      <h2 data-editable="countdownTitle" class="font-pinar text-lg font-bold text-displayCharcoal mb-4">شمارش معکوس تا شب جشن</h2>
+      <div id="countdown-grid" class="grid grid-cols-4 gap-2.5">
+        <div class="countdown-arch py-3.5 px-1">
+          <div id="cd-days" class="font-pinar text-2xl sm:text-3xl font-bold text-displayCharcoal">۰</div>
+          <div class="font-dana text-xs text-charcoal mt-1 font-medium">روز</div>
+        </div>
+        <div class="countdown-arch py-3.5 px-1">
+          <div id="cd-hours" class="font-pinar text-2xl sm:text-3xl font-bold text-displayCharcoal">۰</div>
+          <div class="font-dana text-xs text-charcoal mt-1 font-medium">ساعت</div>
+        </div>
+        <div class="countdown-arch py-3.5 px-1">
+          <div id="cd-minutes" class="font-pinar text-2xl sm:text-3xl font-bold text-displayCharcoal">۰</div>
+          <div class="font-dana text-xs text-charcoal mt-1 font-medium">دقیقه</div>
+        </div>
+        <div class="countdown-arch py-3.5 px-1">
+          <div id="cd-seconds" class="font-pinar text-2xl sm:text-3xl font-bold text-displayCharcoal">۰</div>
+          <div class="font-dana text-xs text-charcoal mt-1 font-medium">ثانیه</div>
+        </div>
+      </div>
+      <p id="countdown-finished-msg" class="hidden mt-3 font-pinar text-sm font-bold text-displayCharcoal">
+        جشن آغاز شده است؛ چشم‌انتظار دیدار گرم شما هستیم.
+      </p>
+    </section>
+
+    <!-- بخش ۳: مکان مراسم و مسیریابی -->
+    <section class="fade-in-up ornamental-card px-6 py-7 text-center">
+      <div class="inline-flex items-center justify-center w-12 h-12 rounded-full inner-glass text-accent mb-3">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+      <h2 data-editable="venueSectionTitle" class="font-pinar text-lg font-bold text-displayCharcoal mb-1">نشانی و مسیریابی تالار</h2>
+      <p id="venue-name" data-editable="venueName" class="font-pinar text-base font-bold text-displayCharcoal mt-2">باغ تالار بنانیه</p>
+      <p id="venue-address" data-editable="venueAddress" class="font-dana text-sm text-ink leading-6 mt-1 font-medium">
+        تهران، بزرگراه ارتش، باغ تالار بنانیه
+      </p>
+      <p class="font-dana text-xs text-charcoal mt-1 mb-5">
+        تلفن تالار:
+        <a id="venue-phone-link" data-editable="venuePhoneDisplay" href="tel:02122982040" class="underline font-bold text-accent" dir="ltr">۰۲۱-۲۲۹۸۲۰۴۰</a>
+      </p>
+
+      <!-- دکمه‌های مسیریابی -->
+      <div class="grid grid-cols-3 gap-2.5">
+        <a
+          id="nav-neshan"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center py-2.5 px-3 rounded-full inner-glass hover:bg-[#FFF9F4]/85 text-ink text-xs sm:text-sm font-bold transition-colors font-dana"
+        >
+          نشان
+        </a>
+        <a
+          id="nav-balad"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center py-2.5 px-3 rounded-full inner-glass hover:bg-[#FFF9F4]/85 text-ink text-xs sm:text-sm font-bold transition-colors font-dana"
+        >
+          بلد
+        </a>
+        <a
+          id="nav-google"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center py-2.5 px-3 rounded-full inner-glass hover:bg-[#FFF9F4]/85 text-ink text-xs sm:text-sm font-bold transition-colors font-dana"
+        >
+          گوگل‌مپ
+        </a>
+      </div>
+    </section>
+
+    <!-- بخش ۴: فرم اعلام حضور (RSVP) -->
+    <section class="fade-in-up ornamental-card px-6 py-7">
+      <div class="text-center mb-5">
+        <h2 data-editable="rsvpTitle" class="font-pinar text-lg font-bold text-displayCharcoal">اعلام حضور میهمانان</h2>
+        <p data-editable="rsvpSubtitle" class="font-dana text-xs text-ink mt-1 font-medium">بسیار خوشحال می‌شویم پیش از مراسم، از حضور ارزشمند شما آگاه شویم.</p>
+      </div>
+
+      <form id="rsvp-form" class="space-y-4">
+        <div>
+          <label for="rsvp-name" class="block font-dana text-xs font-bold text-ink mb-1.5">نام و نام خانوادگی</label>
+          <input
+            id="rsvp-name"
+            type="text"
+            required
+            placeholder="برای مثال: خانواده محترم رضایی"
+            class="w-full rounded-2xl inner-input px-4 py-2.5 text-sm placeholder:text-charcoal/60 font-dana"
+          />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="rsvp-status" class="block font-dana text-xs font-bold text-ink mb-1.5">وضعیت حضور</label>
+            <select
+              id="rsvp-status"
+              class="w-full rounded-2xl inner-input px-3.5 py-2.5 text-sm font-dana"
+            >
+              <option value="با کمال میل حضور می‌یابم">با کمال میل حضور می‌یابم</option>
+              <option value="متأسفانه امکان حضور ندارم">متأسفانه امکان حضور ندارم</option>
+            </select>
+          </div>
+
+          <div id="guest-count-wrapper">
+            <label for="rsvp-count" class="block font-dana text-xs font-bold text-ink mb-1.5">تعداد نفرات</label>
+            <select
+              id="rsvp-count"
+              class="w-full rounded-2xl inner-input px-3.5 py-2.5 text-sm font-dana"
+            >
+              <option value="1">۱ نفر</option>
+              <option value="2" selected>۲ نفر</option>
+              <option value="3">۳ نفر</option>
+              <option value="4">۴ نفر</option>
+              <option value="5">۵ نفر</option>
+              <option value="6">۶ نفر</option>
+              <option value="7">۷ نفر</option>
+              <option value="8">۸ نفر</option>
+              <option value="9">۹ نفر</option>
+              <option value="10">۱۰ نفر</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="rsvp-message" class="block font-dana text-xs font-bold text-ink mb-1.5">پیام تبریک و یادبود (اختیاری)</label>
+          <textarea
+            id="rsvp-message"
+            rows="3"
+            placeholder="پیام تبریک یا آرزوی نیک خود را برای ما بنویسید..."
+            class="w-full rounded-2xl inner-input px-4 py-2.5 text-sm placeholder:text-charcoal/60 resize-none font-dana"
+          ></textarea>
+        </div>
+
+        <button
+          id="rsvp-submit-btn"
+          type="submit"
+          class="accent-btn w-full py-3 rounded-2xl text-sm font-bold font-dana"
+        >
+          ثبت پاسخ و پیام یادبود
+        </button>
+
+        <div id="rsvp-feedback" class="hidden inner-glass text-ink px-4 py-3 text-xs sm:text-sm text-center font-bold font-dana"></div>
+      </form>
+    </section>
+
+    <!-- بخش ۵: دفتر یادبود میهمانان -->
+    <section class="fade-in-up ornamental-card px-6 py-7">
+      <div class="flex items-center justify-between mb-4">
+        <h3 data-editable="guestbookTitle" class="font-pinar text-base font-bold text-displayCharcoal">دفتر یادبود میهمانان</h3>
+        <span id="guestbook-count" class="font-dana text-xs font-bold text-charcoal"></span>
+      </div>
+      <div id="guestbook-list" class="space-y-3 max-h-72 overflow-y-auto pl-1"></div>
+    </section>
+
+    <!-- فوتر صمیمی و معیار -->
+    <footer class="ornamental-card text-center py-4 px-5">
+      <p data-editable="footerLine1" class="font-pinar text-sm font-bold text-displayCharcoal">به امید دیداری گرم و شبی به‌یادماندنی در کنار شما</p>
+      <p id="footer-couple-date" class="font-dana text-xs text-ink/85 mt-1 font-medium">مصطفی کریمی و دوشیزه اصلانی • شنبه، ۳ بهمن ۱۴۰۵</p>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================
+       اسکریپت اصلی کارت دعوت و تنظیمات متمرکز (CONFIG)
+       ========================================================= -->
+  <script>
+    /**
+     * تنظیمات مرکزی کارت دعوت (CONFIG)
+     */
+    const CONFIG = {
+      SHOW_EDITOR: true,
+      envelopeTitle: 'دعوت‌نامه جشن عروسی',
+      groomName: 'مصطفی کریمی',
+      brideName: 'دوشیزه اصلانی',
+      defaultGuestName: 'خانواده محترم رضایی',
+      greetingPrefix: 'میهمان گرامی،',
+      invitationText: 'با دل‌هایی سرشار از مهر و شادمانی، شما را به جشن آغاز زندگی مشترکمان دعوت می‌نماییم.',
+      persianDateText: 'شنبه، ۳ بهمن ۱۴۰۵',
+      persianTimeText: 'ساعت ۱۹:۰۰',
+      // تاریخ میلادی معادل ۳ بهمن ۱۴۰۵ ساعت ۱۹:۰۰ به وقت تهران
+      targetIsoDate: '2027-01-23T19:00:00+03:30',
+      venueName: 'باغ تالار بنانیه',
+      venueAddress: 'تهران، بزرگراه ارتش، باغ تالار بنانیه',
+      venuePhoneDisplay: '۰۲۱-۲۲۹۸۲۰۴۰',
+      musicUrl: '',
+      googleSheetWebhookUrl: ''
+    };
+
+    // تبدیل اعداد انگلیسی به فارسی
+    function toPersianDigits(input) {
+      const persianMap = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return String(input).replace(/\d/g, (d) => persianMap[Number(d)]);
+    }
+
+    // تبدیل اعداد فارسی به انگلیسی برای لینک تلفن
+    function toEnglishDigits(input) {
+      const persianMap = '۰۱۲۳۴۵۶۷۸۹';
+      return String(input).replace(/[۰-۹]/g, (d) => persianMap.indexOf(d)).replace(/[^\d+]/g, '');
+    }
+
+    // تبدیل کد رنگ Hex به R, G, B برای شفافیت کارت
+    function hexToRgbString(hex) {
+      const clean = hex.replace('#', '');
+      const bigint = parseInt(clean, 16);
+      const r = (bigint >> 16) & 255;
+      const g = (bigint >> 8) & 255;
+      const b = bigint & 255;
+      return `${r}, ${g}, ${b}`;
+    }
+
+    // خواندن نام اختصاصی مهمان از آدرس لینک (?guest=...) یا استفاده از نام پیش‌فرض
+    function getGuestNameFromUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const raw = params.get('guest');
+        if (!raw || !raw.trim()) return CONFIG.defaultGuestName;
+        return decodeURIComponent(raw).replace(/[-_]+/g, ' ').trim();
+      } catch (e) {
+        return CONFIG.defaultGuestName;
+      }
+    }
+
+    // به‌روزرسانی لینک‌های مسیریابی تالار
+    function updateNavigationLinks() {
+      const query = encodeURIComponent(CONFIG.venueName + ' تهران');
+      document.getElementById('nav-google').href = `https://www.google.com/maps/search/?api=1&query=${query}`;
+      document.getElementById('nav-neshan').href = `https://neshan.org/maps/search/${query}`;
+      document.getElementById('nav-balad').href = `https://balad.ir/search?q=${query}`;
+    }
+
+    // اعمال تنظیمات CONFIG روی صفحه
+    function initPageContent() {
+      document.getElementById('envelope-title').textContent = CONFIG.envelopeTitle;
+      document.getElementById('groom-name').textContent = CONFIG.groomName;
+      document.getElementById('bride-name').textContent = CONFIG.brideName;
+      document.getElementById('invitation-text').textContent = CONFIG.invitationText;
+      document.getElementById('wedding-date-text').textContent = CONFIG.persianDateText;
+      document.getElementById('wedding-time-text').textContent = CONFIG.persianTimeText;
+      document.getElementById('venue-name').textContent = CONFIG.venueName;
+      document.getElementById('venue-address').textContent = CONFIG.venueAddress;
+      document.getElementById('footer-couple-date').textContent = `${CONFIG.groomName} و ${CONFIG.brideName} • ${CONFIG.persianDateText}`;
+
+      const phoneEl = document.getElementById('venue-phone-link');
+      phoneEl.textContent = CONFIG.venuePhoneDisplay;
+      phoneEl.href = 'tel:' + toEnglishDigits(CONFIG.venuePhoneDisplay);
+
+      updateNavigationLinks();
+
+      const guestName = getGuestNameFromUrl();
+      document.getElementById('envelope-guest-name').textContent = guestName;
+      document.getElementById('guest-banner-text').textContent = `${CONFIG.greetingPrefix} ${guestName}`.trim();
+      document.getElementById('rsvp-name').value = guestName;
+    }
+
+    // =========================================================
+    // موتور موسیقی پس‌زمینه (فایل MP3 محلی یا چنگ/پیانو داخلی)
+    // =========================================================
+    let isMusicPlaying = false;
+    let audioCtx = null;
+    let synthInterval = null;
+
+    function updateMusicButtonUI() {
+      const btn = document.getElementById('music-toggle-btn');
+      if (isMusicPlaying) btn.classList.remove('music-paused');
+      else btn.classList.add('music-paused');
+    }
+
+    function playRomanticNote(freq, startTime, duration) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, startTime);
+
+      gain.gain.setValueAtTime(0.0001, startTime);
+      gain.gain.exponentialRampToValueAtTime(0.05, startTime + 0.06);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(startTime);
+      osc.stop(startTime + duration + 0.05);
+    }
+
+    function startBuiltInMusic() {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+
+        const arpeggios = [
+          [261.63, 329.63, 392.00, 523.25],
+          [220.00, 261.63, 329.63, 440.00],
+          [174.61, 220.00, 261.63, 349.23],
+          [196.00, 246.94, 293.66, 392.00]
+        ];
+        let chordIdx = 0;
+
+        const playChord = () => {
+          if (!audioCtx || !isMusicPlaying) return;
+          const notes = arpeggios[chordIdx % arpeggios.length];
+          const now = audioCtx.currentTime;
+          notes.forEach((freq, i) => playRomanticNote(freq, now + i * 0.42, 1.9));
+          chordIdx++;
+        };
+
+        playChord();
+        synthInterval = setInterval(playChord, 2200);
+      } catch (e) {}
+    }
+
+    function stopBuiltInMusic() {
+      if (synthInterval) {
+        clearInterval(synthInterval);
+        synthInterval = null;
+      }
+    }
+
+    function startMusic() {
+      if (isMusicPlaying) return;
+      isMusicPlaying = true;
+      updateMusicButtonUI();
+
+      if (CONFIG.musicUrl) {
+        const audioEl = document.getElementById('bg-audio-el');
+        if (!audioEl.src) audioEl.src = CONFIG.musicUrl;
+        audioEl.volume = 0.45;
+        audioEl.play().catch(() => startBuiltInMusic());
+      } else {
+        startBuiltInMusic();
+      }
+    }
+
+    function stopMusic() {
+      isMusicPlaying = false;
+      updateMusicButtonUI();
+      if (CONFIG.musicUrl) document.getElementById('bg-audio-el').pause();
+      stopBuiltInMusic();
+    }
+
+    function toggleMusic() {
+      if (isMusicPlaying) stopMusic();
+      else startMusic();
+    }
+
+    // =========================================================
+    // باز کردن پاکت دعوت‌نامه
+    // =========================================================
+    function openInvitation() {
+      const box = document.getElementById('envelope-box');
+      const overlay = document.getElementById('envelope-overlay');
+
+      box.classList.add('envelope-opening');
+      startMusic();
+
+      setTimeout(() => {
+        overlay.classList.add('opened');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        revealSections();
+      }, 650);
+    }
+
+    function revealSections() {
+      const sections = document.querySelectorAll('.fade-in-up');
+      sections.forEach((sec, idx) => {
+        setTimeout(() => sec.classList.add('visible'), idx * 140);
+      });
+    }
+
+    // =========================================================
+    // شمارش معکوس زنده تا ۳ بهمن ۱۴۰۵ ساعت ۱۹:۰۰
+    // =========================================================
+    function startCountdown() {
+      const targetTime = new Date(CONFIG.targetIsoDate).getTime();
+
+      function update() {
+        const diff = targetTime - Date.now();
+        if (diff <= 0) {
+          document.getElementById('cd-days').textContent = '۰';
+          document.getElementById('cd-hours').textContent = '۰';
+          document.getElementById('cd-minutes').textContent = '۰';
+          document.getElementById('cd-seconds').textContent = '۰';
+          document.getElementById('countdown-finished-msg').classList.remove('hidden');
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        document.getElementById('cd-days').textContent = toPersianDigits(days);
+        document.getElementById('cd-hours').textContent = toPersianDigits(hours);
+        document.getElementById('cd-minutes').textContent = toPersianDigits(minutes);
+        document.getElementById('cd-seconds').textContent = toPersianDigits(seconds);
+      }
+
+      update();
+      setInterval(update, 1000);
+    }
+
+    // =========================================================
+    // دانلود فایل تقویم (.ics) برای ۲۳ ژانویه ۲۰۲۷ (۱۹:۰۰ تا ۲۳:۳۰ تهران)
+    // =========================================================
+    function downloadCalendarFile() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Wedding Invitation//FA',
+        'BEGIN:VEVENT',
+        'DTSTART:20270123T153000Z',
+        'DTEND:20270123T200000Z',
+        `SUMMARY:جشن عروسی ${CONFIG.groomName} و ${CONFIG.brideName}`,
+        `LOCATION:${CONFIG.venueAddress}`,
+        `DESCRIPTION:با کمال افتخار چشم‌انتظار دیدار شما در جشن عروسی ${CONFIG.groomName} و ${CONFIG.brideName} هستیم.`,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'wedding-invitation.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    // =========================================================
+    // فرم اعلام حضور (RSVP) و دفتر یادبود مهمانان
+    // =========================================================
+    const STORAGE_KEY = 'wedding_guestbook_mostafa_aslani_v2';
+
+    function getDefaultGuestbookEntries() {
+      return [
+        {
+          name: 'خانواده محترم رضایی',
+          status: 'با کمال میل حضور می‌یابم',
+          count: '۲',
+          message: 'پیوندتان مبارک؛ برایتان عمری سرشار از آرامش، عشق و خوشبختی آرزو می‌نماییم.',
+          date: 'ثبت‌شده'
+        }
+      ];
+    }
+
+    function loadGuestbook() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) return JSON.parse(saved);
+      } catch (e) {}
+      return getDefaultGuestbookEntries();
+    }
+
+    function saveGuestbook(entries) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+      } catch (e) {}
+    }
+
+    function renderGuestbook() {
+      const listEl = document.getElementById('guestbook-list');
+      const countEl = document.getElementById('guestbook-count');
+      const entries = loadGuestbook().filter((item) => item.message && item.message.trim());
+
+      countEl.textContent = `${toPersianDigits(entries.length)} یادداشت`;
+      listEl.innerHTML = '';
+
+      if (entries.length === 0) {
+        listEl.innerHTML = '<p class="text-xs text-charcoal/80 text-center py-4 font-dana">نخستین پیام تبریک را شما ثبت نمایید.</p>';
+        return;
+      }
+
+      entries.forEach((entry) => {
+        const card = document.createElement('div');
+        card.className = 'inner-glass p-3.5 text-right';
+
+        const header = document.createElement('div');
+        header.className = 'flex items-center justify-between gap-2 mb-1.5';
+
+        const author = document.createElement('span');
+        author.className = 'font-pinar text-sm font-bold text-displayCharcoal';
+        author.textContent = entry.name;
+
+        const badge = document.createElement('span');
+        badge.className = 'font-dana text-[11px] px-2.5 py-0.5 rounded-full bg-[#FFF9F4]/80 border border-accent/20 text-accent font-bold';
+        badge.textContent = entry.status;
+
+        const msg = document.createElement('p');
+        msg.className = 'font-dana text-xs sm:text-sm text-ink leading-6';
+        msg.textContent = entry.message;
+
+        header.appendChild(author);
+        header.appendChild(badge);
+        card.appendChild(header);
+        card.appendChild(msg);
+        listEl.appendChild(card);
+      });
+    }
+
+    function initRsvpForm() {
+      const statusSelect = document.getElementById('rsvp-status');
+      const countWrapper = document.getElementById('guest-count-wrapper');
+      const form = document.getElementById('rsvp-form');
+      const feedback = document.getElementById('rsvp-feedback');
+
+      statusSelect.addEventListener('change', () => {
+        const isAttending = statusSelect.value === 'با کمال میل حضور می‌یابم';
+        countWrapper.style.opacity = isAttending ? '1' : '0.45';
+        document.getElementById('rsvp-count').disabled = !isAttending;
+      });
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('rsvp-name').value.trim();
+        const status = statusSelect.value;
+        const count = status === 'با کمال میل حضور می‌یابم' ? document.getElementById('rsvp-count').value : '0';
+        const message = document.getElementById('rsvp-message').value.trim();
+
+        if (!name) return;
+
+        const newEntry = {
+          name,
+          status,
+          count,
+          message,
+          date: new Date().toLocaleDateString('fa-IR')
+        };
+
+        const entries = loadGuestbook();
+        entries.unshift(newEntry);
+        saveGuestbook(entries);
+        renderGuestbook();
+
+        if (CONFIG.googleSheetWebhookUrl) {
+          try {
+            await fetch(CONFIG.googleSheetWebhookUrl, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(newEntry)
+            });
+          } catch (err) {}
+        }
+
+        feedback.textContent = status === 'با کمال میل حضور می‌یابم'
+          ? `با سپاس فراوان از ${name}؛ پاسخ شما با موفقیت ثبت شد و مشتاقانه چشم‌انتظار دیدار گرم شما هستیم.`
+          : `با سپاس از اطلاع‌رسانی شما، ${name}؛ جای شما در جشن ما بسیار خالی خواهد بود و آرزوی سلامتی و شادکامی برایتان داریم.`;
+        feedback.classList.remove('hidden');
+
+        document.getElementById('rsvp-message').value = '';
+      });
+    }
+
+    // =========================================================
+    // منطق منوی دو‌تب ویرایش زنده (متن‌ها + رنگ، شفافیت و فونت)
+    // =========================================================
+    const THEME_DEFAULTS = {
+      '--card-tint-rgb': '238, 198, 184',
+      cardTintHex: '#EEC6B8',
+      '--card-opacity': '0.65',
+      '--card-blur': '0px',
+      '--accent-color': '#731E18',
+      '--accent-secondary': '#5C140E',
+      '--gold-color': '#B58448',
+      '--heading-color': '#2F3133',
+      '--text-color': '#1E1B18',
+      '--muted-text': '#3A3532',
+      '--font-heading': "'Pinar', 'Vazirmatn', sans-serif",
+      '--font-body': "'Dana', 'Vazirmatn', sans-serif",
+      '--couple-size': '2.2rem',
+      '--body-size': '0.95rem'
+    };
+
+    const currentTheme = { ...THEME_DEFAULTS };
+
+    function toggleEditorPanel() {
+      document.getElementById('editor-panel').classList.toggle('closed');
+    }
+
+    function switchEditorTab(tabName) {
+      const textsTab = document.getElementById('tab-content-texts');
+      const styleTab = document.getElementById('tab-content-style');
+      const btnTexts = document.getElementById('tab-btn-texts');
+      const btnStyle = document.getElementById('tab-btn-style');
+
+      if (tabName === 'texts') {
+        textsTab.classList.remove('hidden');
+        styleTab.classList.add('hidden');
+        btnTexts.className = 'py-2 rounded-xl text-xs font-bold transition-colors bg-[#1E1B18] text-white shadow-sm';
+        btnStyle.className = 'py-2 rounded-xl text-xs font-bold transition-colors bg-white text-gray-700 hover:bg-gray-100 border border-gray-200';
+      } else {
+        textsTab.classList.add('hidden');
+        styleTab.classList.remove('hidden');
+        btnStyle.className = 'py-2 rounded-xl text-xs font-bold transition-colors bg-[#1E1B18] text-white shadow-sm';
+        btnTexts.className = 'py-2 rounded-xl text-xs font-bold transition-colors bg-white text-gray-700 hover:bg-gray-100 border border-gray-200';
+      }
+    }
+
+    function populateTextEditorInputs() {
+      const fields = [
+        'envelopeTitle',
+        'defaultGuestName',
+        'groomName',
+        'brideName',
+        'greetingPrefix',
+        'invitationText',
+        'persianDateText',
+        'persianTimeText',
+        'venueName',
+        'venueAddress',
+        'venuePhoneDisplay'
+      ];
+      fields.forEach((key) => {
+        const input = document.getElementById('ed-' + key);
+        if (input) input.value = CONFIG[key] || '';
+      });
+    }
+
+    function updateTextField(key, value) {
+      CONFIG[key] = value;
+      initPageContent();
+    }
+
+    function toggleInlineEdit(enabled) {
+      document.body.classList.toggle('inline-edit-active', enabled);
+      document.querySelectorAll('[data-editable]').forEach((el) => {
+        el.contentEditable = enabled ? 'true' : 'false';
+      });
+      showToast(enabled ? 'حالت ویرایش مستقیم روی کارت فعال شد.' : 'حالت ویرایش مستقیم غیرفعال شد.');
+    }
+
+    function initInlineEditSync() {
+      document.querySelectorAll('[data-editable]').forEach((el) => {
+        el.addEventListener('input', () => {
+          const key = el.getAttribute('data-editable');
+          if (key && key in CONFIG) {
+            CONFIG[key] = el.textContent.trim();
+            const input = document.getElementById('ed-' + key);
+            if (input) input.value = CONFIG[key];
+            if (key === 'venueName') updateNavigationLinks();
+            if (key === 'groomName' || key === 'brideName' || key === 'persianDateText') {
+              document.getElementById('footer-couple-date').textContent = `${CONFIG.groomName} و ${CONFIG.brideName} • ${CONFIG.persianDateText}`;
+            }
+          }
+        });
+      });
+    }
+
+    // پیش‌نمایش زنده عکس پس‌زمینه انتخابی کاربر
+    function handleBgImageUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const objectUrl = URL.createObjectURL(file);
+      document.body.style.backgroundImage = `url('${objectUrl}')`;
+      showToast('عکس پس‌زمینه برای پیش‌نمایش زنده اعمال شد!');
+    }
+
+    function updateCardTintColor(hexVal) {
+      currentTheme.cardTintHex = hexVal;
+      const rgbStr = hexToRgbString(hexVal);
+      currentTheme['--card-tint-rgb'] = rgbStr;
+      document.documentElement.style.setProperty('--card-tint-rgb', rgbStr);
+      document.getElementById('hex-card-tint').textContent = hexVal.toUpperCase();
+    }
+
+    function updateOpacityVar(val) {
+      currentTheme['--card-opacity'] = val;
+      document.documentElement.style.setProperty('--card-opacity', val);
+      document.getElementById('val-card-opacity').textContent = val;
+    }
+
+    function updatePxVar(varName, numValue, labelId) {
+      const formatted = `${numValue}px`;
+      currentTheme[varName] = formatted;
+      document.documentElement.style.setProperty(varName, formatted);
+      if (labelId) document.getElementById(labelId).textContent = formatted;
+    }
+
+    function updateCssVar(varName, value, hexLabelId) {
+      currentTheme[varName] = value;
+      document.documentElement.style.setProperty(varName, value);
+      if (hexLabelId) document.getElementById(hexLabelId).textContent = value.toUpperCase();
+    }
+
+    function updateSizeVar(varName, numValue, labelId) {
+      const formatted = `${numValue}rem`;
+      currentTheme[varName] = formatted;
+      document.documentElement.style.setProperty(varName, formatted);
+      if (labelId) document.getElementById(labelId).textContent = formatted;
+    }
+
+    function resetThemeDefaults() {
+      Object.assign(currentTheme, THEME_DEFAULTS);
+
+      document.documentElement.style.setProperty('--card-tint-rgb', currentTheme['--card-tint-rgb']);
+      document.documentElement.style.setProperty('--card-opacity', currentTheme['--card-opacity']);
+      document.documentElement.style.setProperty('--card-blur', currentTheme['--card-blur']);
+      document.documentElement.style.setProperty('--accent-color', currentTheme['--accent-color']);
+      document.documentElement.style.setProperty('--heading-color', currentTheme['--heading-color']);
+      document.documentElement.style.setProperty('--text-color', currentTheme['--text-color']);
+      document.documentElement.style.setProperty('--font-heading', currentTheme['--font-heading']);
+      document.documentElement.style.setProperty('--font-body', currentTheme['--font-body']);
+      document.documentElement.style.setProperty('--couple-size', currentTheme['--couple-size']);
+
+      document.getElementById('pick-card-tint').value = currentTheme.cardTintHex;
+      document.getElementById('hex-card-tint').textContent = currentTheme.cardTintHex;
+      document.getElementById('range-card-opacity').value = currentTheme['--card-opacity'];
+      document.getElementById('val-card-opacity').textContent = currentTheme['--card-opacity'];
+      document.getElementById('range-card-blur').value = 0;
+      document.getElementById('val-card-blur').textContent = '0px';
+      document.getElementById('pick-accent').value = currentTheme['--accent-color'];
+      document.getElementById('hex-accent').textContent = currentTheme['--accent-color'];
+      document.getElementById('pick-heading').value = currentTheme['--heading-color'];
+      document.getElementById('hex-heading').textContent = currentTheme['--heading-color'];
+      document.getElementById('pick-text').value = currentTheme['--text-color'];
+      document.getElementById('hex-text').textContent = currentTheme['--text-color'];
+      document.getElementById('select-heading-font').value = currentTheme['--font-heading'];
+      document.getElementById('select-body-font').value = currentTheme['--font-body'];
+      document.getElementById('range-couple-size').value = 2.2;
+      document.getElementById('val-couple-size').textContent = '2.2rem';
+
+      showToast('تنظیمات رنگ و شفافیت به حالت پیش‌فرض بازگشت.');
+    }
+
+    function buildRootCssBlock() {
+      return `:root {\n` +
+        `      --card-tint-rgb: ${currentTheme['--card-tint-rgb']};\n` +
+        `      --card-opacity: ${currentTheme['--card-opacity']};\n` +
+        `      --card-blur: ${currentTheme['--card-blur']};\n` +
+        `      --accent-color: ${currentTheme['--accent-color']};\n` +
+        `      --accent-secondary: ${currentTheme['--accent-secondary']};\n` +
+        `      --gold-color: ${currentTheme['--gold-color']};\n` +
+        `      --heading-color: ${currentTheme['--heading-color']};\n` +
+        `      --text-color: ${currentTheme['--text-color']};\n` +
+        `      --muted-text: ${currentTheme['--muted-text']};\n` +
+        `      --font-heading: ${currentTheme['--font-heading']};\n` +
+        `      --font-body: ${currentTheme['--font-body']};\n` +
+        `      --couple-size: ${currentTheme['--couple-size']};\n` +
+        `      --body-size: ${currentTheme['--body-size']};\n` +
+        `    }`;
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('editor-toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    function downloadFinalHtml() {
+      const wasInline = document.body.classList.contains('inline-edit-active');
+      if (wasInline) {
+        document.body.classList.remove('inline-edit-active');
+        document.querySelectorAll('[data-editable]').forEach((el) => el.removeAttribute('contenteditable'));
+      }
+
+      const cloneDoc = document.documentElement.cloneNode(true);
+      const cloneBody = cloneDoc.querySelector('body');
+      // حذف آدرس موقت blob تا فایل نهایی همیشه از bg-art.jpg کنار خودش بخواند
+      if (cloneBody) cloneBody.style.removeProperty('background-image');
+
+      const cloneOverlay = cloneDoc.querySelector('#envelope-overlay');
+      if (cloneOverlay) cloneOverlay.classList.remove('opened');
+      const cloneBox = cloneDoc.querySelector('#envelope-box');
+      if (cloneBox) cloneBox.classList.remove('envelope-opening');
+      const clonePanel = cloneDoc.querySelector('#editor-panel');
+      if (clonePanel) clonePanel.classList.add('closed');
+
+      const exportConfig = { ...CONFIG, SHOW_EDITOR: false };
+      let fullHtml = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+      fullHtml = fullHtml.replace(/:root\s*\{[\s\S]*?\}/, buildRootCssBlock());
+      fullHtml = fullHtml.replace(/const CONFIG = \{[\s\S]*?\};/, 'const CONFIG = ' + JSON.stringify(exportConfig, null, 6) + ';');
+
+      if (wasInline) {
+        document.body.classList.add('inline-edit-active');
+        document.querySelectorAll('[data-editable]').forEach((el) => { el.contentEditable = 'true'; });
+      }
+
+      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('فایل نهایی index.html (بدون منو) با تمام تغییرات دانلود شد!');
+    }
+
+    function initEditorVisibility() {
+      if (!CONFIG.SHOW_EDITOR) {
+        const btn = document.getElementById('editor-toggle-btn');
+        const panel = document.getElementById('editor-panel');
+        if (btn) btn.style.display = 'none';
+        if (panel) panel.style.display = 'none';
+      }
+    }
+
+    // راه‌اندازی اولیه پس از بارگذاری صفحه
+    window.addEventListener('DOMContentLoaded', () => {
+      initEditorVisibility();
+      initPageContent();
+      populateTextEditorInputs();
+      initInlineEditSync();
+      startCountdown();
+      renderGuestbook();
+      initRsvpForm();
+    });
+  </script>
+</body>
+</html>
